@@ -1,5 +1,7 @@
 # Implementing AI Quant Trading with Python — Dummy Data Examples
 
+English edition: [AI Quant Trading with Python on Packt](https://www.packtpub.com/en-kr/product/ai-quant-trading-with-python-9781809311672). Chapter numbers below refer to the repository exercises.
+
 This repository contains **33 runnable scripts** covering the quick start in Chapter 00 through Chapter 27, plus a learning guide in Chapter 28. They follow the concepts shared by the Korean, English, and Japanese editions of the book. Runnable examples and repository documentation use English. All Python listings share canonical English source; surrounding explanations and non-Python illustrations may be translated.
 
 In the chapter scripts, all prices, volumes, returns, and order events are **dummy data**, generated or hardcoded in the examples. These exercises are for learning and testing. No account, API key, broker connection, or market data download is required. Installing dependencies requires internet access; the examples run locally afterward. Reported returns describe synthetic experiments.
